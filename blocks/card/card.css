@@ -1,0 +1,7 @@
+.card {
+border-radius: 4px;
+box-shadow: 0 0 5px grey;
+box-sizing: border-box;
+padding: 20px;
+position: relative;
+}

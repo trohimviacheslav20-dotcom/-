@@ -1,0 +1,8 @@
+.photo-grid {
+/* сверстаем сетку картинок (600 в высоту, 20 - промежуток) */
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+grid-template-rows: repeat(3, 1fr);
+gap: 20px;
+min-height: 600px;
+}

@@ -1,0 +1,9 @@
+.card__heading-marker {
+color: white;
+padding: 5px;
+font-size: 14px;
+/* сдвинем маркер на 12 вверх и на 10 влево */
+position: absolute;
+top: -12px;
+left: -10px;
+}

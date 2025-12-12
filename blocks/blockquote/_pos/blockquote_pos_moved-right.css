@@ -1,0 +1,5 @@
+.blockquote_pos_moved-right {
+/* сдвинем цитату слева на 60 пикселей */
+position: relative;
+left: 60px;
+}

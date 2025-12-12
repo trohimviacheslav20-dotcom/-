@@ -1,0 +1,8 @@
+.root__cover {
+background-image: url(../images/cover.jpg);
+/* разместим по центру слона */
+display: flex;
+justify-content: center;
+align-items: center;
+position: relative;
+}
